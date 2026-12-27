@@ -199,14 +199,50 @@ PAGES = [
            ("أين يأتي دور سيڤورا", "تتضمن تقارير مبيعات سيڤورا ضريبة القيمة المضافة، وتصل الإيصالات إلى القيود اليومية. شاركنا متطلباتك للفوترة الإلكترونية وسنؤكد الإعداد المدعوم ونطاق التسجيل لمنشأتك.")],
    faq=[("من يجب عليه الالتزام بالفوترة الإلكترونية؟", "المسجلون في ضريبة القيمة المضافة في السعودية. راجع zatca.gov.sa للقواعد والاستثناءات التي تنطبق عليك."),
         ("كيف أعرف متى تنطبق المرحلة الثانية على منشأتي؟", "تُبلغ الهيئة المنشآت مسبقًا بموجة الربط الخاصة بها. راجع zatca.gov.sa وحسابك لدى الهيئة لمعرفة موعدك.")])}),
+ ("choose", "how-to-choose-a-pos", "terminal", "guide", {
+  "en": dict(nav="How to choose a POS", title="How to Choose a POS System in Saudi Arabia | Ceevora POS",
+   desc="A buyer's checklist for choosing a POS or cashier system in Saudi Arabia: ZATCA, mada, offline sales, Arabic receipts, stock, support, true cost and demo tests.",
+   h1="How to choose a POS system in Saudi Arabia",
+   lead="A POS (point of sale, or cashier system) records each sale, takes the payment, prints the receipt and updates stock and reports. To choose one, check ZATCA support, mada payments, offline sales and Arabic first. Then test your busiest hour in a live demo before you compare prices.",
+   points=[("1. Ask about ZATCA in writing", "VAT-registered businesses must follow the e-invoicing rules. Ask which phase and wave the provider supports for your business, and how sales made offline are reported later."),
+           ("2. Check mada and your payment terminal", "Ask which terminals and payment providers are supported, whether the amount goes to the terminal by itself, and how a failed payment is handled."),
+           ("3. Turn the internet off in the demo", "Make a sale, print the receipt and reconnect. Ask which jobs still need a connection. Refunds and reports often do."),
+           ("4. Use it in Arabic", "Look at the cashier screen, receipt and reports in Arabic, not only the menu names. Let a cashier try it, not only the owner."),
+           ("5. Follow one item through stock", "Sell a latte and see whether milk, beans and the cup are deducted. Then try waste, a stock count and a transfer between branches."),
+           ("6. Close a shift", "Count the drawer, record cash in and out, and see how a shortage is shown and who approved each refund."),
+           ("7. Follow the money to your accounts", "Ask your accountant to check how a day's sales, VAT and payment methods reach the ledger, and whether a total can be traced to its receipts."),
+           ("8. Add up the full cost", "Ask for the price per branch, till and user, then add hardware, setup, training, payment fees and extra modules. Compare the total for two years."),
+           ("9. Ask how you would leave", "Check the contract length, the notice period and whether you can export your products, customers and sales.")],
+   faq=[("What is the difference between a POS and a cashier system?", "In daily use they mean the same thing. A modern POS also covers stock, staff permissions, reports and accounting, not only the cash drawer."),
+        ("Does a small café need a POS?", "If the café is VAT-registered, it must issue electronic invoices from a compliant system. Even below that, a POS shows which items sell and whether the drawer balances."),
+        ("Can a POS work without the internet?", "Many can record sales offline and sync later, but the limits differ. In Ceevora, supported counter sales are saved on the till and sync when the connection returns. Refunds and reports need a connection.")]),
+  "ar": dict(nav="كيف تختار نظام كاشير", title="كيف تختار نظام كاشير في السعودية؟ دليل الشراء | سيڤورا POS",
+   desc="قائمة عملية لاختيار نظام كاشير أو نقاط بيع في السعودية: الفوترة الإلكترونية، مدى، البيع دون اتصال، الإيصال العربي، المخزون، الدعم، التكلفة الكاملة واختبارات العرض.",
+   h1="كيف تختار نظام كاشير في السعودية؟",
+   lead="نظام الكاشير (نقطة البيع أو POS) يسجّل كل عملية بيع، ويستقبل الدفع، ويطبع الإيصال، ويحدّث المخزون والتقارير. لاختياره، تحقّق أولًا من الفوترة الإلكترونية ومدى والبيع دون اتصال واللغة العربية، ثم جرّب ساعة الذروة في عرض حي قبل مقارنة الأسعار.",
+   points=[("1. اسأل عن الفوترة الإلكترونية كتابيًا", "يجب على المسجلين في ضريبة القيمة المضافة الالتزام بقواعد الفوترة الإلكترونية. اسأل عن المرحلة والموجة التي يدعمها المزوّد لمنشأتك، وكيف يُبلَّغ لاحقًا عن المبيعات دون اتصال."),
+           ("2. تحقّق من مدى وجهاز الدفع", "اسأل عن الأجهزة ومزوّدي الدفع المدعومين، وهل ينتقل المبلغ إلى الجهاز تلقائيًا، وكيف تُعالج العملية الفاشلة."),
+           ("3. اقطع الإنترنت أثناء العرض", "أجرِ عملية بيع واطبع الإيصال ثم أعد الاتصال. اسأل عمّا يحتاج إلى اتصال، فغالبًا ما يحتاج إليه الاسترجاع والتقارير."),
+           ("4. استخدمه بالعربية", "راجع شاشة الكاشير والإيصال والتقارير بالعربية، لا أسماء القائمة فقط. ودع الكاشير يجرّبه، لا المالك وحده."),
+           ("5. تتبّع صنفًا واحدًا في المخزون", "بِع لاتيه وانظر هل يُخصم الحليب والبن والكوب. ثم جرّب الهدر والجرد والتحويل بين الفروع."),
+           ("6. أغلق وردية", "عُدّ النقد في الدرج، وسجّل الداخل والخارج، وانظر كيف يظهر العجز ومن وافق على كل استرجاع."),
+           ("7. تتبّع المال حتى حساباتك", "اطلب من محاسبك مراجعة وصول مبيعات اليوم والضريبة وطرق الدفع إلى الدفتر، وهل يمكن تتبع الإجمالي حتى إيصالاته."),
+           ("8. احسب التكلفة الكاملة", "اطلب السعر لكل فرع وجهاز ومستخدم، ثم أضف الأجهزة والإعداد والتدريب ورسوم الدفع والوحدات الإضافية. قارن الإجمالي لسنتين."),
+           ("9. اسأل كيف تنتقل إلى نظام آخر", "راجع مدة العقد ومهلة الإشعار وهل يمكنك تصدير المنتجات والعملاء والمبيعات.")],
+   faq=[("ما الفرق بين نقطة البيع ونظام الكاشير؟", "في الاستخدام اليومي هما الشيء نفسه. ويشمل نظام نقاط البيع الحديث المخزون وصلاحيات الموظفين والتقارير والمحاسبة، لا درج النقد فقط."),
+        ("هل يحتاج المقهى الصغير إلى نظام كاشير؟", "إذا كان المقهى مسجلًا في ضريبة القيمة المضافة فعليه إصدار فواتير إلكترونية من نظام متوافق. وحتى دون ذلك، يوضح النظام الأصناف الأكثر مبيعًا وهل النقد في الدرج مطابق."),
+        ("هل يعمل نظام الكاشير دون إنترنت؟", "يستطيع كثير منها تسجيل المبيعات دون اتصال ومزامنتها لاحقًا، لكن الحدود تختلف. في سيڤورا تُحفظ مبيعات الكاونتر المدعومة على الجهاز وتُزامَن عند عودة الاتصال، ويحتاج الاسترجاع والتقارير إلى اتصال.")])}),
 ]
+
+# guide pages that are marked up as articles, with the date their facts were last checked
+ARTICLE = {"zatca": "2026-12-04", "choose": "2026-12-27"}
 
 UI = {
  "en": dict(sol="Solutions", home="Home", demo="Book a demo", other="العربية", flag="sa", olang="ar", types="Who it's for", features="Features", guides="Guides",
-            what="What you get", cta_t="See it on your kind of shop", cta_b="Tell us how many shops and registers you run. We will walk through a sale, shift close, stock transfer and daily journal voucher.",
+            what="What you get", check="What to check", cta_t="See it on your kind of shop", cta_b="Tell us how many shops and registers you run. We will walk through a sale, shift close, stock transfer and daily journal voucher.",
             faq="Common questions", more="More from Ceevora POS", tag="Point of sale and store operations for Saudi Arabia", rights="All rights reserved.", contact="Contact", shot="Ceevora POS screen", tour="Watch the tour"),
  "ar": dict(sol="الحلول", home="الرئيسية", demo="احجز عرضًا", other="English", flag="ca", olang="en", types="لمن هذا النظام", features="المزايا", guides="أدلة",
-            what="ما الذي تحصل عليه", cta_t="شاهده على نوع متجرك", cta_b="أخبرنا بعدد الفروع والأجهزة لديك، وسنعرض لك عملية بيع وإغلاق وردية وتحويل مخزون وقيدًا يوميًا.",
+            what="ما الذي تحصل عليه", check="ما الذي تتحقق منه", cta_t="شاهده على نوع متجرك", cta_b="أخبرنا بعدد الفروع والأجهزة لديك، وسنعرض لك عملية بيع وإغلاق وردية وتحويل مخزون وقيدًا يوميًا.",
             faq="أسئلة شائعة", more="المزيد من سيڤورا POS", tag="نقاط البيع وعمليات المتاجر في السعودية", rights="جميع الحقوق محفوظة.", contact="تواصل معنا", shot="شاشة من سيڤورا POS", tour="شاهد الجولة"),
 }
 
@@ -275,8 +311,8 @@ def page(lang, key, slug, k, T):
               {"@type": "ListItem", "position": 2, "name": P["nav"], "item": me}]},
           {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
               {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in P["faq"]]}]
-    if key == "zatca":
-        ld[0]["@type"] = "Article"; ld[0]["headline"] = P["h1"]; ld[0]["author"] = {"@id": SITE + "#org"}; ld[0]["dateModified"] = "2026-12-04"
+    if key in ARTICLE:
+        ld[0]["@type"] = "Article"; ld[0]["headline"] = P["h1"]; ld[0]["author"] = {"@id": SITE + "#org"}; ld[0]["dateModified"] = ARTICLE[key]
     og = f"{SITE}assets/og-{lang}.jpg?v=3"
     pts = "".join(f'<article class="mod"><h3>{E(h)}</h3><p>{E(p)}</p></article>' for h, p in P["points"])
     faq = "".join(f"<details><summary>{E(q)}</summary><p>{E(a)}</p></details>" for q, a in P["faq"])
@@ -292,7 +328,7 @@ def page(lang, key, slug, k, T):
 <link rel="alternate" hreflang="ar" href="{url("ar", slug)}">
 <link rel="alternate" hreflang="x-default" href="{url("en", slug)}">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta property="og:type" content="{"article" if key == "zatca" else "website"}"><meta property="og:site_name" content="Ceevora POS"><meta property="og:url" content="{me}">
+<meta property="og:type" content="{"article" if key in ARTICLE else "website"}"><meta property="og:site_name" content="Ceevora POS"><meta property="og:url" content="{me}">
 <meta property="og:title" content="{E(P["title"])}"><meta property="og:description" content="{E(P["desc"])}">
 <meta property="og:image" content="{og}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:locale" content="{"ar_SA" if lang == "ar" else "en_US"}">
@@ -330,7 +366,7 @@ def page(lang, key, slug, k, T):
   </div>
   <div class="wrap"><figure class="hero-shot lg lg-pane">{shot(lang, k, R, U["shot"] + ": " + P["nav"])}</figure></div>
 </section>
-<section class="sec light"><div class="wrap"><h2>{U["what"]}</h2><div class="grid">{pts}</div></div></section>
+<section class="sec light"><div class="wrap"><h2>{U["check" if key == "choose" else "what"]}</h2><div class="grid">{pts}</div></div></section>
 <section class="sec" id="faq"><div class="wrap"><h2>{U["faq"]}</h2>{faq}</div></section>
 <section class="sec dark"><div class="blobs" aria-hidden="true"><i></i></div><div class="wrap"><h2>{U["cta_t"]}</h2><p class="intro">{U["cta_b"]}</p><div class="ctas"><a class="btn btn-solid" href="{home}#contact">{U["demo"]}</a></div></div></section>
 <section class="sec"><div class="wrap"><h2>{U["more"]}</h2><div class="lp-links">{links(lang, R, slug)}</div></div></section>
@@ -375,10 +411,10 @@ if __name__ == "__main__":
     # sitemap: one <url> per page pair with hreflang
     sm = Path("sitemap.xml")
     urls = "".join(
-        f'\n  <url><loc>{url(lang, slug)}</loc><lastmod>2026-12-04</lastmod>'
+        f'\n  <url><loc>{url(lang, slug)}</loc><lastmod>{ARTICLE.get(key, "2026-12-04")}</lastmod>'
         f'<xhtml:link rel="alternate" hreflang="en" href="{url("en", slug)}"/><xhtml:link rel="alternate" hreflang="ar" href="{url("ar", slug)}"/>'
         f'<xhtml:link rel="alternate" hreflang="x-default" href="{url("en", slug)}"/></url>'
-        for _, slug, _, _, _ in PAGES for lang in ("en", "ar"))
+        for key, slug, _, _, _ in PAGES for lang in ("en", "ar"))
     sm.write_text(splice(sm.read_text(encoding="utf-8"), "<!--lp-->", "<!--/lp-->", urls + "\n", "</urlset>"), encoding="utf-8", newline="\n")
     ll = Path("llms.txt")
     lst = "\n## Pages\n\n" + "".join(f'- {T["en"]["nav"]}: {url("en", slug)} (Arabic: {url("ar", slug)})\n' for _, slug, _, _, T in PAGES)

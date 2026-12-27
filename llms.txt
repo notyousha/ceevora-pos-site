@@ -38,6 +38,7 @@ Pricing: quoted per business after a demo (no public price list).
 - Multi-branch POS: https://ceevora.com/multi-branch-pos/ (Arabic: https://ceevora.com/ar/multi-branch-pos/)
 - AI Report Builder: https://ceevora.com/ai-report-builder/ (Arabic: https://ceevora.com/ar/ai-report-builder/)
 - ZATCA e-invoicing guide: https://ceevora.com/zatca-e-invoicing/ (Arabic: https://ceevora.com/ar/zatca-e-invoicing/)
+- How to choose a POS: https://ceevora.com/how-to-choose-a-pos/ (Arabic: https://ceevora.com/ar/how-to-choose-a-pos/)
 <!--/lp-->## Media
 
 - Product tour video (English, 88 s): https://youtu.be/eZoAXbNy2o8
