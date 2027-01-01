@@ -37,6 +37,9 @@ Pricing: quoted per business after a demo (no public price list).
 - Inventory management: https://ceevora.com/inventory-management/ (Arabic: https://ceevora.com/ar/inventory-management/)
 - Multi-branch POS: https://ceevora.com/multi-branch-pos/ (Arabic: https://ceevora.com/ar/multi-branch-pos/)
 - AI Report Builder: https://ceevora.com/ai-report-builder/ (Arabic: https://ceevora.com/ar/ai-report-builder/)
+- Central kitchen: https://ceevora.com/central-kitchen-pos/ (Arabic: https://ceevora.com/ar/central-kitchen-pos/)
+- POS accounting: https://ceevora.com/pos-accounting/ (Arabic: https://ceevora.com/ar/pos-accounting/)
+- About Ceevora: https://ceevora.com/about/ (Arabic: https://ceevora.com/ar/about/)
 - ZATCA e-invoicing guide: https://ceevora.com/zatca-e-invoicing/ (Arabic: https://ceevora.com/ar/zatca-e-invoicing/)
 - How to choose a POS: https://ceevora.com/how-to-choose-a-pos/ (Arabic: https://ceevora.com/ar/how-to-choose-a-pos/)
 <!--/lp-->## Media

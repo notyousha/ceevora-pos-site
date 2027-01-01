@@ -176,6 +176,89 @@ PAGES = [
            ("فلاتر التاريخ والموقع", "حدد أي إجابة بفترة زمنية أو مجموعة فروع."),
            ("صدّر النتيجة", "صدّر النتائج المدعومة لمشاركتها مع فريقك أو محاسبك.")],
    faq=[("هل منشئ التقارير بالذكاء الاصطناعي مشمول؟", "هو وحدة تقارير اختيارية. اسأل عنه عند حجز العرض التوضيحي.")])}),
+ ("kitchen", "central-kitchen-pos", "stock", "feature", {
+  "en": dict(nav="Central kitchen", title="POS with Central Kitchen for Bakery & Café Chains | Ceevora POS",
+   desc="Run a central kitchen and several shops in one POS: receive finished goods, transfer stock between branches, track batches, expiry, waste and damage. For Saudi Arabia.",
+   h1="A POS for shops supplied by a central kitchen",
+   lead="Ceevora POS is a point of sale for bakery, donut and café chains that make products in one kitchen and sell them in several shops. Each shop receives finished goods into its own stock, sells them at the till and records what was wasted.",
+   points=[("Receive from the central kitchen", "Shops receive finished goods from the kitchen into their own stock."),
+           ("Transfer between shops", "Move stock from a branch that has too much to one that is running out."),
+           ("Track batches and expiry", "Follow batch and expiry dates for raw materials, packaging and finished goods."),
+           ("Record waste and damage", "Log what was thrown away or damaged, so a stock count difference has an explanation."),
+           ("Deduct recipe ingredients", "When Inventory is enabled and a product has a recipe, each sale deducts its ingredients."),
+           ("Sell to dealers, schools and cafés", "Keep customer-specific prices and credit terms for the businesses you supply.")],
+   faq=[("What is a central kitchen POS?", "It is a point of sale linked to the stock of a shared production kitchen. The kitchen makes the goods, each shop receives them into its own stock, and sales at the till reduce that stock."),
+        ("Can I move stock from one branch to another?", "Yes. Ceevora records transfers between shops as well as receipts from the central kitchen."),
+        ("Can I sell on credit to other businesses?", "Yes. You can set customer-specific prices and credit terms for dealers, schools and cafés.")]),
+  "ar": dict(nav="المطبخ المركزي", title="نظام كاشير مع مطبخ مركزي للمخابز والمقاهي | سيڤورا POS",
+   desc="أدر المطبخ المركزي وعدة فروع في نظام كاشير واحد: استلام المنتجات الجاهزة، والتحويل بين الفروع، وتتبع الدفعات وتواريخ الانتهاء والهدر والتالف في السعودية.",
+   h1="نظام كاشير للفروع التي يزوّدها مطبخ مركزي",
+   lead="سيڤورا POS نظام نقاط بيع لسلاسل المخابز والدونات والمقاهي التي تُنتج في مطبخ واحد وتبيع في عدة فروع. يستلم كل فرع المنتجات الجاهزة في مخزونه، ويبيعها عند الكاشير، ويسجّل الهدر.",
+   points=[("الاستلام من المطبخ المركزي", "تستلم الفروع المنتجات الجاهزة من المطبخ في مخزونها الخاص."),
+           ("التحويل بين الفروع", "انقل المخزون من فرع لديه فائض إلى فرع أوشك مخزونه على النفاد."),
+           ("تتبّع الدفعات وتواريخ الانتهاء", "تابع الدفعات وتواريخ الانتهاء للمواد الخام والتغليف والمنتجات الجاهزة."),
+           ("تسجيل الهدر والتالف", "سجّل ما أُتلف أو تضرر ليكون لفروقات الجرد تفسير واضح."),
+           ("خصم مكونات الوصفة", "عند تفعيل المخزون ووجود وصفة للمنتج، يخصم كل بيع مكوناته."),
+           ("البيع للموزعين والمدارس والمقاهي", "احتفظ بأسعار خاصة وشروط ائتمان للمنشآت التي تزوّدها.")],
+   faq=[("ما نظام الكاشير المرتبط بالمطبخ المركزي؟", "هو نظام نقاط بيع مرتبط بمخزون مطبخ إنتاج مشترك. يُنتج المطبخ الأصناف، ويستلمها كل فرع في مخزونه، ثم تخفّض المبيعات هذا المخزون."),
+        ("هل يمكن نقل المخزون من فرع إلى آخر؟", "نعم. يسجّل سيڤورا التحويلات بين الفروع والاستلام من المطبخ المركزي."),
+        ("هل يمكن البيع الآجل لمنشآت أخرى؟", "نعم. يمكنك تحديد أسعار خاصة وشروط ائتمان للموزعين والمدارس والمقاهي.")])}),
+ ("accounting", "pos-accounting", "jv_details", "feature", {
+  "en": dict(nav="POS accounting", title="POS with Accounting: Daily Journal Vouchers | Ceevora POS",
+   desc="Ceevora POS turns each store's sales day into a daily journal voucher mapped to your chart of accounts, with drill-down to the receipts. For Saudi cafés and shops.",
+   h1="From the till to the ledger, every day",
+   lead="Ceevora POS turns a store's sales day into a daily journal voucher. Payment methods and business events are mapped to your chart of accounts, and your accountant can open a total and see the receipts behind it.",
+   points=[("One voucher per store, per day", "Each store has its own daily journal voucher, so branches stay separate in the books."),
+           ("Mapped to your chart of accounts", "Link payment methods and business events to the accounts you already use."),
+           ("Drill down to receipts", "Open a voucher and trace its totals back to the receipts."),
+           ("VAT in the sales reports", "Sales reports include VAT and export to CSV or Excel."),
+           ("Cash reconciled at shift close", "Record cash in and out of the drawer and reconcile it when the shift closes.")],
+   faq=[("What is a daily journal voucher in a POS?", "It is an accounting entry that sums up one store's sales day: how customers paid, the VAT and the accounts each amount belongs to."),
+        ("Can my accountant check where a total came from?", "Yes. Vouchers in Ceevora drill down to the receipts behind them."),
+        ("Can I export sales and VAT reports?", "Yes. Daily sales, promotions and VAT reports export to CSV or Excel.")]),
+  "ar": dict(nav="محاسبة نقاط البيع", title="نظام كاشير مع محاسبة وقيود يومية | سيڤورا POS",
+   desc="يحوّل سيڤورا POS مبيعات كل فرع إلى قيد يومي مرتبط بدليل الحسابات، مع إمكانية الرجوع إلى الإيصالات. للمقاهي والمطاعم والمحلات في السعودية.",
+   h1="من الكاشير إلى دفتر الأستاذ كل يوم",
+   lead="يحوّل سيڤورا POS يوم مبيعات الفرع إلى قيد يومي. تُربط طرق الدفع وأحداث العمل بدليل الحسابات لديك، ويستطيع محاسبك فتح أي إجمالي ورؤية الإيصالات التي يتكوّن منها.",
+   points=[("قيد لكل فرع كل يوم", "لكل فرع قيده اليومي، فتبقى حسابات الفروع منفصلة."),
+           ("مرتبط بدليل حساباتك", "اربط طرق الدفع وأحداث العمل بالحسابات التي تستخدمها."),
+           ("الرجوع إلى الإيصالات", "افتح القيد وتتبّع إجمالياته حتى الإيصالات."),
+           ("الضريبة في تقارير المبيعات", "تشمل تقارير المبيعات ضريبة القيمة المضافة وتُصدَّر إلى CSV أو Excel."),
+           ("مطابقة النقد عند إغلاق الوردية", "سجّل النقد الداخل والخارج من الدرج وطابقه عند إغلاق الوردية.")],
+   faq=[("ما القيد اليومي في نظام الكاشير؟", "هو قيد محاسبي يلخّص يوم مبيعات فرع واحد: طرق الدفع والضريبة والحسابات التي يعود إليها كل مبلغ."),
+        ("هل يستطيع محاسبي معرفة مصدر أي إجمالي؟", "نعم. يمكن الانتقال من القيود في سيڤورا إلى الإيصالات التي تتكوّن منها."),
+        ("هل يمكن تصدير تقارير المبيعات والضريبة؟", "نعم. تُصدَّر تقارير المبيعات اليومية والعروض والضريبة إلى CSV أو Excel.")])}),
+ ("about", "about", "dashboard", "guide", {
+  "en": dict(nav="About Ceevora", title="What Is Ceevora POS? Features, Devices and Limits",
+   desc="Ceevora POS is a cloud point of sale and back-office system for cafés, bakeries, restaurants and retail in Saudi Arabia, in Arabic and English, on Windows and Android.",
+   h1="What is Ceevora POS?",
+   lead="Ceevora POS (Arabic: سيڤورا) is a cloud point of sale and back-office system for cafés, bakeries, donut shops, restaurants and specialty retail in Saudi Arabia and the Middle East. It runs on Windows and Android POS devices, in Arabic and English.",
+   points=[("Who it suits", "Shops that want sales, stock and daily accounting in one system, including chains with several branches or a central kitchen."),
+           ("What it covers", "Checkout, shifts and cash, products and promotions, purchasing and inventory, transfers, customer credit, journal vouchers and reports."),
+           ("Languages", "The whole system works in Arabic, right to left, and in English."),
+           ("Devices", "Windows and Android POS devices. Printers, drawers, scanners, scales and payment terminals are confirmed model by model."),
+           ("What needs the internet", "Supported counter sales work offline and sync later. Online refunds, reports and provider integrations need a connection."),
+           ("Price", "Ceevora quotes each business after a demo, based on its shops, tills and modules.")],
+   faq=[("Is Ceevora available in Arabic?", "Yes. Ceevora POS works in Arabic, right to left, and in English."),
+        ("Which businesses is Ceevora for?", "Cafés, bakeries, donut shops, restaurants and specialty retail shops in Saudi Arabia and the Middle East, from one shop to several branches."),
+        ("How much does Ceevora POS cost?", "There is no public price list. Ceevora gives a quote after a demo, based on your shops, tills and modules."),
+        ("Does Ceevora support ZATCA e-invoicing?", "Share your ZATCA requirements with Ceevora, and the team will confirm the supported configuration and onboarding scope for your business."),
+        ("How do I contact Ceevora?", "Email info@ceevora.com or book a demo on ceevora.com.")]),
+  "ar": dict(nav="عن سيڤورا", title="ما هو سيڤورا POS؟ المزايا والأجهزة والحدود",
+   desc="سيڤورا POS نظام كاشير سحابي وإدارة خلفية للمقاهي والمخابز والمطاعم والمحلات في السعودية، بالعربية والإنجليزية، ويعمل على أجهزة ويندوز وأندرويد.",
+   h1="ما هو سيڤورا POS؟",
+   lead="سيڤورا POS (بالإنجليزية Ceevora) نظام نقاط بيع سحابي وإدارة خلفية للمقاهي والمخابز ومحلات الدونات والمطاعم والمتاجر المتخصصة في السعودية والشرق الأوسط. يعمل على أجهزة ويندوز وأندرويد بالعربية والإنجليزية.",
+   points=[("لمن يناسب", "للمحلات التي تريد المبيعات والمخزون والمحاسبة اليومية في نظام واحد، ومنها السلاسل متعددة الفروع أو ذات المطبخ المركزي."),
+           ("ماذا يشمل", "البيع، والورديات والنقد، والمنتجات والعروض، والمشتريات والمخزون، والتحويلات، والبيع الآجل، والقيود اليومية، والتقارير."),
+           ("اللغات", "يعمل النظام كاملًا بالعربية من اليمين إلى اليسار وبالإنجليزية."),
+           ("الأجهزة", "أجهزة نقاط بيع ويندوز وأندرويد. ويُؤكَّد توافق الطابعات والأدراج والماسحات والموازين وأجهزة الدفع حسب الطراز."),
+           ("ما يحتاج إلى الإنترنت", "تعمل مبيعات الكاونتر المدعومة دون اتصال وتُزامَن لاحقًا. ويحتاج الاسترجاع عبر الإنترنت والتقارير وتكاملات المزوّدين إلى اتصال."),
+           ("السعر", "يقدّم سيڤورا عرض سعر لكل منشأة بعد العرض التجريبي حسب الفروع والأجهزة والوحدات.")],
+   faq=[("هل يدعم سيڤورا اللغة العربية؟", "نعم. يعمل سيڤورا POS بالعربية من اليمين إلى اليسار وبالإنجليزية."),
+        ("لأي الأعمال صُمم سيڤورا؟", "للمقاهي والمخابز ومحلات الدونات والمطاعم والمتاجر المتخصصة في السعودية والشرق الأوسط، من فرع واحد إلى عدة فروع."),
+        ("كم سعر سيڤورا POS؟", "لا توجد قائمة أسعار منشورة. يقدّم سيڤورا عرض سعر بعد العرض التجريبي حسب الفروع والأجهزة والوحدات."),
+        ("هل يدعم سيڤورا الفوترة الإلكترونية للهيئة؟", "شاركنا متطلباتك الخاصة بهيئة الزكاة والضريبة والجمارك، وسيؤكد الفريق الإعداد المدعوم ونطاق التهيئة لمنشأتك."),
+        ("كيف أتواصل مع سيڤورا؟", "راسل info@ceevora.com أو احجز عرضًا من موقع ceevora.com.")])}),
  ("zatca", "zatca-e-invoicing", "jv_details", "guide", {
   "en": dict(nav="ZATCA e-invoicing guide", title="ZATCA E-Invoicing (Fatoora) Guide for Saudi Shops | Ceevora POS",
    desc="A plain guide to ZATCA e-invoicing in Saudi Arabia: Phase 1 generation, Phase 2 integration waves, what changes at the till and what to ask your POS provider.",
@@ -235,6 +318,7 @@ PAGES = [
 ]
 
 # guide pages that are marked up as articles, with the date their facts were last checked
+MODIFIED = {k: "2027-01-01" for k in ("kitchen", "accounting", "about")}  # last real content change, for the sitemap
 ARTICLE = {"zatca": "2026-12-04", "choose": "2026-12-27"}
 
 UI = {
@@ -304,13 +388,15 @@ def page(lang, key, slug, k, T):
     other = f'{R}{"" if lang == "ar" else "ar/"}{slug}/'
     me = url(lang, slug)
     ld = [{"@context": "https://schema.org", "@type": "WebPage", "name": P["title"], "description": P["desc"], "url": me, "inLanguage": lang,
-           "isPartOf": {"@type": "WebSite", "name": "Ceevora POS", "url": SITE}, "about": {"@type": "SoftwareApplication", "name": "Ceevora POS", "url": SITE},
+           "isPartOf": {"@type": "WebSite", "name": "Ceevora POS", "url": SITE}, "about": {"@type": "SoftwareApplication", "@id": SITE + "#app", "name": "Ceevora POS", "url": SITE},
            "publisher": {"@id": SITE + "#org"}, "primaryImageOfPage": url("en") + ("assets/ar/cevora-%s-1600.webp" % k if lang == "ar" else "assets/cevora-%s.webp" % k)},
           {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
               {"@type": "ListItem", "position": 1, "name": U["home"], "item": url(lang)},
               {"@type": "ListItem", "position": 2, "name": P["nav"], "item": me}]},
           {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
               {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in P["faq"]]}]
+    if key == "about":
+        ld[0]["@type"] = "AboutPage"
     if key in ARTICLE:
         ld[0]["@type"] = "Article"; ld[0]["headline"] = P["h1"]; ld[0]["author"] = {"@id": SITE + "#org"}; ld[0]["dateModified"] = ARTICLE[key]
     og = f"{SITE}assets/og-{lang}.jpg?v=3"
@@ -411,7 +497,7 @@ if __name__ == "__main__":
     # sitemap: one <url> per page pair with hreflang
     sm = Path("sitemap.xml")
     urls = "".join(
-        f'\n  <url><loc>{url(lang, slug)}</loc><lastmod>{ARTICLE.get(key, "2026-12-04")}</lastmod>'
+        f'\n  <url><loc>{url(lang, slug)}</loc><lastmod>{ARTICLE.get(key) or MODIFIED.get(key, "2026-12-04")}</lastmod>'
         f'<xhtml:link rel="alternate" hreflang="en" href="{url("en", slug)}"/><xhtml:link rel="alternate" hreflang="ar" href="{url("ar", slug)}"/>'
         f'<xhtml:link rel="alternate" hreflang="x-default" href="{url("en", slug)}"/></url>'
         for key, slug, _, _, _ in PAGES for lang in ("en", "ar"))
