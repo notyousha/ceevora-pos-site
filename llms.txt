@@ -1,6 +1,6 @@
-# Ceevora POS
+# Ceevora (POS and ERP)
 
-> Ceevora POS (Arabic: سيڤورا POS) is a cloud point of sale and back-office system for cafés, bakeries and donut shops, restaurants and specialty retail in Saudi Arabia and the Middle East. It runs on Windows and Android POS devices, in Arabic (right to left) and English.
+> Ceevora (Arabic: سيڤورا) is a cloud point of sale and ERP system for cafés, bakeries and donut shops, restaurants and specialty retail in Saudi Arabia and the Middle East. The POS runs on Windows and Android devices. The ERP can be bought with the POS or on its own. Both work in Arabic (right to left) and English.
 
 Website (English): https://ceevora.com/
 Website (Arabic): https://ceevora.com/ar/
@@ -17,6 +17,7 @@ Pricing: quoted per business, by email or in an online meeting.
 - Central kitchen and store transfers: receive finished goods from a central kitchen, move stock between shops, track waste and damage.
 - Customers and credit orders: customer-specific prices and credit terms for dealers, schools and cafés.
 - Accounting and general ledger: payment methods and business events mapped to the chart of accounts; store-level daily journal vouchers with drill-down to receipts.
+- ERP: general ledger and financial statements, accounts payable and receivable, bank reconciliation, fixed assets, budgeting, production, HR and payroll, projects and cost centres.
 - Management console and reports: sales by shop, hour, terminal, cashier, product and category; daily sales, promotions and VAT reports with CSV or Excel export.
 - AI Report Builder (optional module): ask plain-language questions about sales, filter by date and location, export results to Excel.
 - Multi-branch management: locations, registered terminals, role-based staff access and supervisor approvals.
@@ -39,7 +40,9 @@ Pricing: quoted per business, by email or in an online meeting.
 - AI Report Builder: https://ceevora.com/ai-report-builder/ (Arabic: https://ceevora.com/ar/ai-report-builder/)
 - Central kitchen: https://ceevora.com/central-kitchen-pos/ (Arabic: https://ceevora.com/ar/central-kitchen-pos/)
 - POS accounting: https://ceevora.com/pos-accounting/ (Arabic: https://ceevora.com/ar/pos-accounting/)
+- ERP: https://ceevora.com/erp/ (Arabic: https://ceevora.com/ar/erp/)
 - About Ceevora: https://ceevora.com/about/ (Arabic: https://ceevora.com/ar/about/)
+- ZATCA Wave 25: https://ceevora.com/zatca-wave-25/ (Arabic: https://ceevora.com/ar/zatca-wave-25/)
 - ZATCA e-invoicing guide: https://ceevora.com/zatca-e-invoicing/ (Arabic: https://ceevora.com/ar/zatca-e-invoicing/)
 - How to choose a POS: https://ceevora.com/how-to-choose-a-pos/ (Arabic: https://ceevora.com/ar/how-to-choose-a-pos/)
 <!--/lp-->## Media

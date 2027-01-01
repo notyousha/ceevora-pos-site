@@ -228,37 +228,109 @@ PAGES = [
    faq=[("ما القيد اليومي في نظام الكاشير؟", "هو قيد محاسبي يلخّص يوم مبيعات فرع واحد: طرق الدفع والضريبة والحسابات التي يعود إليها كل مبلغ."),
         ("هل يستطيع محاسبي معرفة مصدر أي إجمالي؟", "نعم. يمكن الانتقال من القيود في سيڤورا إلى الإيصالات التي تتكوّن منها."),
         ("هل يمكن تصدير تقارير المبيعات والضريبة؟", "نعم. تُصدَّر تقارير المبيعات اليومية والعروض والضريبة إلى CSV أو Excel.")])}),
+ ("erp", "erp", "jv_details", "feature", {
+  "en": dict(nav="ERP", title="ERP with POS for Restaurants & Shops in Saudi Arabia | Ceevora",
+   desc="Ceevora ERP for Saudi restaurants, bakeries and shops: accounting, payables, receivables, inventory, production, budgets, HR and payroll. With or without the POS.",
+   h1="ERP for restaurants, bakeries and shops in Saudi Arabia",
+   lead="Ceevora is an ERP and point of sale system for cafés, bakeries, restaurants and retail in Saudi Arabia. It brings accounting, purchasing, inventory, production, HR and payroll into one system. Use it with the Ceevora POS, or buy the ERP without it.",
+   points=[("General ledger and financial statements", "Trial balance, profit and loss, and balance sheet, built on your chart of accounts."),
+           ("Payables and receivables", "Supplier bills and payments on one side, customer invoices and collections on the other."),
+           ("Bank reconciliation", "Match your bank statement to the ledger."),
+           ("Fixed assets", "Keep a record of equipment, fittings and other assets."),
+           ("Budgets", "Plan a budget and compare it with what was really spent and earned."),
+           ("Purchasing and inventory", "Purchase orders, deliveries, batches, expiry dates, stock counts and transfers."),
+           ("Production and central kitchen", "Turn raw materials into finished goods and send them to your shops."),
+           ("HR and payroll", "Manage employees and payroll in the same system as your accounts."),
+           ("Projects and cost centres", "See income and costs by project, branch or department."),
+           ("ZATCA e-invoicing", "Ceevora supports ZATCA e-invoicing, including Phase 2 (integration with the Fatoora platform).")],
+   faq=[("Is Ceevora an ERP or a POS?", "It is both. Ceevora has a point of sale for the shop and an ERP for accounting, purchasing, inventory, production, HR and payroll."),
+        ("Can I buy the ERP without the POS?", "Yes. You can use Ceevora ERP on its own and add the POS later."),
+        ("What does an ERP add to a POS?", "A POS records sales. An ERP also handles supplier bills, bank reconciliation, assets, budgets, payroll and financial statements, so the whole business is in one system."),
+        ("How much does Ceevora ERP cost?", "The price depends on your branches, users and modules. Ceevora gives you a quote by email or in an online meeting."),
+        ("Is the ERP available in Arabic?", "Yes. Ceevora works in Arabic, right to left, and in English.")]),
+  "ar": dict(nav="نظام ERP", title="نظام ERP مع كاشير للمطاعم والمحلات في السعودية | سيڤورا",
+   desc="نظام سيڤورا ERP للمطاعم والمخابز والمحلات في السعودية: المحاسبة والموردون والعملاء والمخزون والإنتاج والموازنات والموارد البشرية والرواتب، مع الكاشير أو بدونه.",
+   h1="نظام ERP للمطاعم والمخابز والمحلات في السعودية",
+   lead="سيڤورا نظام تخطيط موارد (ERP) ونقاط بيع للمقاهي والمخابز والمطاعم ومحلات التجزئة في السعودية. يجمع المحاسبة والمشتريات والمخزون والإنتاج والموارد البشرية والرواتب في نظام واحد. استخدمه مع كاشير سيڤورا أو اشترِ نظام ERP وحده.",
+   points=[("دفتر الأستاذ والقوائم المالية", "ميزان المراجعة وقائمة الدخل والميزانية العمومية وفق دليل حساباتك."),
+           ("الذمم الدائنة والمدينة", "فواتير الموردين ومدفوعاتهم، وفواتير العملاء وتحصيلها."),
+           ("التسويات البنكية", "طابق كشف حسابك البنكي مع دفتر الأستاذ."),
+           ("الأصول الثابتة", "احتفظ بسجل للمعدات والتجهيزات والأصول الأخرى."),
+           ("الموازنات", "ضع موازنة وقارنها بالمصروفات والإيرادات الفعلية."),
+           ("المشتريات والمخزون", "أوامر الشراء والاستلام والدفعات وتواريخ الانتهاء والجرد والتحويلات."),
+           ("الإنتاج والمطبخ المركزي", "حوّل المواد الخام إلى منتجات جاهزة وأرسلها إلى فروعك."),
+           ("الموارد البشرية والرواتب", "أدر الموظفين والرواتب في النظام نفسه الذي يضم حساباتك."),
+           ("المشاريع ومراكز التكلفة", "اطّلع على الإيرادات والتكاليف حسب المشروع أو الفرع أو القسم."),
+           ("الفوترة الإلكترونية", "يدعم سيڤورا الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك، بما فيها المرحلة الثانية (الربط مع منصة فاتورة).")],
+   faq=[("هل سيڤورا نظام ERP أم كاشير؟", "كلاهما. يضم سيڤورا نقاط بيع للمتجر ونظام ERP للمحاسبة والمشتريات والمخزون والإنتاج والموارد البشرية والرواتب."),
+        ("هل يمكن شراء نظام ERP بدون الكاشير؟", "نعم. يمكنك استخدام سيڤورا ERP وحده وإضافة الكاشير لاحقًا."),
+        ("ماذا يضيف نظام ERP إلى الكاشير؟", "يسجّل الكاشير المبيعات، أما نظام ERP فيدير أيضًا فواتير الموردين والتسويات البنكية والأصول والموازنات والرواتب والقوائم المالية، فتصبح أعمالك كلها في نظام واحد."),
+        ("كم سعر سيڤورا ERP؟", "يعتمد السعر على عدد الفروع والمستخدمين والوحدات. يقدّم سيڤورا عرض سعر بالبريد الإلكتروني أو في اجتماع عبر الإنترنت."),
+        ("هل نظام ERP متاح بالعربية؟", "نعم. يعمل سيڤورا بالعربية من اليمين إلى اليسار وبالإنجليزية.")])}),
  ("about", "about", "dashboard", "guide", {
-  "en": dict(nav="About Ceevora", title="What Is Ceevora POS? Features, Devices and Limits",
-   desc="Ceevora POS is a cloud point of sale and back-office system for cafés, bakeries, restaurants and retail in Saudi Arabia, in Arabic and English, on Windows and Android.",
-   h1="What is Ceevora POS?",
-   lead="Ceevora POS (Arabic: سيڤورا) is a cloud point of sale and back-office system for cafés, bakeries, donut shops, restaurants and specialty retail in Saudi Arabia and the Middle East. It runs on Windows and Android POS devices, in Arabic and English.",
+  "en": dict(nav="About Ceevora", title="What Is Ceevora? POS and ERP Features, Devices and Limits",
+   desc="Ceevora is a POS and ERP system for cafés, bakeries, restaurants and retail in Saudi Arabia, in Arabic and English. The POS runs on Windows and Android.",
+   h1="What is Ceevora?",
+   lead="Ceevora (Arabic: سيڤورا) is a point of sale and ERP system for cafés, bakeries, donut shops, restaurants and specialty retail in Saudi Arabia and the Middle East. The POS runs on Windows and Android devices, and the ERP can be bought with it or on its own. Both work in Arabic and English.",
    points=[("Who it suits", "Shops that want sales, stock and daily accounting in one system, including chains with several branches or a central kitchen."),
-           ("What it covers", "Checkout, shifts and cash, products and promotions, purchasing and inventory, transfers, customer credit, journal vouchers and reports."),
+           ("What it covers", "POS: checkout, shifts, promotions and reports. ERP: accounting, payables, receivables, bank reconciliation, assets, budgets, purchasing, inventory, production, HR and payroll."),
            ("Languages", "The whole system works in Arabic, right to left, and in English."),
            ("Devices", "Windows and Android POS devices. Printers, drawers, scanners, scales and payment terminals are confirmed model by model."),
            ("What needs the internet", "Supported counter sales work offline and sync later. Online refunds, reports and provider integrations need a connection."),
            ("Price", "Each business gets its own quote, by email or in an online meeting, based on its shops, tills and modules.")],
-   faq=[("Is Ceevora available in Arabic?", "Yes. Ceevora POS works in Arabic, right to left, and in English."),
+   faq=[("Is Ceevora an ERP or a POS?", "It is both, and you can buy the ERP with or without the POS."),
+        ("Is Ceevora available in Arabic?", "Yes. Ceevora POS works in Arabic, right to left, and in English."),
         ("Which businesses is Ceevora for?", "Cafés, bakeries, donut shops, restaurants and specialty retail shops in Saudi Arabia and the Middle East, from one shop to several branches."),
         ("How much does Ceevora POS cost?", "The price depends on your shops, tills and modules. Ceevora gives you a quote by email or in an online meeting."),
         ("Does Ceevora support ZATCA e-invoicing?", "Yes. Ceevora supports ZATCA e-invoicing, including Phase 2 (integration with the Fatoora platform)."),
         ("How do I contact Ceevora?", "Email info@ceevora.com or book a demo on ceevora.com.")]),
-  "ar": dict(nav="عن سيڤورا", title="ما هو سيڤورا POS؟ المزايا والأجهزة والحدود",
-   desc="سيڤورا POS نظام كاشير سحابي وإدارة خلفية للمقاهي والمخابز والمطاعم والمحلات في السعودية، بالعربية والإنجليزية، ويعمل على أجهزة ويندوز وأندرويد.",
-   h1="ما هو سيڤورا POS؟",
-   lead="سيڤورا POS (بالإنجليزية Ceevora) نظام نقاط بيع سحابي وإدارة خلفية للمقاهي والمخابز ومحلات الدونات والمطاعم والمتاجر المتخصصة في السعودية والشرق الأوسط. يعمل على أجهزة ويندوز وأندرويد بالعربية والإنجليزية.",
+  "ar": dict(nav="عن سيڤورا", title="ما هو سيڤورا؟ مزايا الكاشير ونظام ERP والأجهزة",
+   desc="سيڤورا نظام كاشير ونظام ERP للمقاهي والمخابز والمطاعم والمحلات في السعودية، بالعربية والإنجليزية. يعمل الكاشير على أجهزة ويندوز وأندرويد.",
+   h1="ما هو سيڤورا؟",
+   lead="سيڤورا (بالإنجليزية Ceevora) نظام نقاط بيع ونظام ERP للمقاهي والمخابز ومحلات الدونات والمطاعم والمتاجر المتخصصة في السعودية والشرق الأوسط. يعمل الكاشير على أجهزة ويندوز وأندرويد، ويمكن شراء نظام ERP معه أو وحده. وكلاهما بالعربية والإنجليزية.",
    points=[("لمن يناسب", "للمحلات التي تريد المبيعات والمخزون والمحاسبة اليومية في نظام واحد، ومنها السلاسل متعددة الفروع أو ذات المطبخ المركزي."),
-           ("ماذا يشمل", "البيع، والورديات والنقد، والمنتجات والعروض، والمشتريات والمخزون، والتحويلات، والبيع الآجل، والقيود اليومية، والتقارير."),
+           ("ماذا يشمل", "الكاشير: البيع والورديات والعروض والتقارير. نظام ERP: المحاسبة والذمم الدائنة والمدينة والتسويات البنكية والأصول والموازنات والمشتريات والمخزون والإنتاج والموارد البشرية والرواتب."),
            ("اللغات", "يعمل النظام كاملًا بالعربية من اليمين إلى اليسار وبالإنجليزية."),
            ("الأجهزة", "أجهزة نقاط بيع ويندوز وأندرويد. ويُؤكَّد توافق الطابعات والأدراج والماسحات والموازين وأجهزة الدفع حسب الطراز."),
            ("ما يحتاج إلى الإنترنت", "تعمل مبيعات الكاونتر المدعومة دون اتصال وتُزامَن لاحقًا. ويحتاج الاسترجاع عبر الإنترنت والتقارير وتكاملات المزوّدين إلى اتصال."),
            ("السعر", "تحصل كل منشأة على عرض سعر خاص بالبريد الإلكتروني أو في اجتماع عبر الإنترنت، حسب الفروع والأجهزة والوحدات.")],
-   faq=[("هل يدعم سيڤورا اللغة العربية؟", "نعم. يعمل سيڤورا POS بالعربية من اليمين إلى اليسار وبالإنجليزية."),
+   faq=[("هل سيڤورا نظام ERP أم كاشير؟", "كلاهما، ويمكنك شراء نظام ERP مع الكاشير أو بدونه."),
+        ("هل يدعم سيڤورا اللغة العربية؟", "نعم. يعمل سيڤورا POS بالعربية من اليمين إلى اليسار وبالإنجليزية."),
         ("لأي الأعمال صُمم سيڤورا؟", "للمقاهي والمخابز ومحلات الدونات والمطاعم والمتاجر المتخصصة في السعودية والشرق الأوسط، من فرع واحد إلى عدة فروع."),
         ("كم سعر سيڤورا POS؟", "يعتمد السعر على عدد الفروع والأجهزة والوحدات. يقدّم سيڤورا عرض سعر بالبريد الإلكتروني أو في اجتماع عبر الإنترنت."),
         ("هل يدعم سيڤورا الفوترة الإلكترونية للهيئة؟", "نعم. يدعم سيڤورا الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك، بما فيها المرحلة الثانية (الربط مع منصة فاتورة)."),
         ("كيف أتواصل مع سيڤورا؟", "راسل info@ceevora.com أو احجز عرضًا من موقع ceevora.com.")])}),
+ ("wave25", "zatca-wave-25", "terminal", "guide", {
+  "en": dict(nav="ZATCA Wave 25", title="ZATCA Wave 25: 1 February 2027 Deadline for Shops | Ceevora",
+   desc="ZATCA Wave 25 covers businesses with VAT-taxable revenue above SAR 187,500 in 2022 to 2025. Integrate by 1 February 2027. A plain checklist for cafés and shops.",
+   h1="ZATCA Wave 25: what small shops must do by 1 February 2027",
+   lead="ZATCA's twenty-fifth wave covers businesses whose revenue subject to VAT exceeded SAR 187,500 in 2022, 2023, 2024 or 2025. They must connect their e-invoicing system to the Fatoora platform by 1 February 2027. That brings in many small cafés, bakeries, restaurants and shops. This is general information, not tax advice.",
+   points=[("1. Check your revenue", "Look at your revenue subject to VAT for 2022, 2023, 2024 and 2025. If it went above SAR 187,500, check with ZATCA or your accountant whether you are in this wave."),
+           ("2. Look for ZATCA's notice", "ZATCA notifies the businesses in each wave. Check the email and mobile number on your ZATCA account are up to date."),
+           ("3. Ask your POS provider one question", "Does this system support Phase 2 integration today, for my business? Ask for the answer in writing. A receipt with a QR code is Phase 1 and is not enough."),
+           ("4. Count your tills", "List every branch and every device that issues invoices, because each one may need to be connected."),
+           ("5. Get your Fatoora login ready", "The person with access to your Fatoora account creates the one-time code used to connect a system."),
+           ("6. Test before the deadline", "Connect, make a sale and a refund, and confirm ZATCA accepted both. Leave time to fix problems.")],
+   faq=[("Who is in ZATCA Wave 25?", "Businesses whose revenue subject to VAT exceeded SAR 187,500 in 2022, 2023, 2024 or 2025, according to ZATCA's announcement of 24 July 2026."),
+        ("What is the ZATCA Wave 25 deadline?", "1 February 2027."),
+        ("Is a QR code on the receipt enough?", "No. A QR code is part of Phase 1. Phase 2 means your system connects to ZATCA's Fatoora platform."),
+        ("Does Ceevora support Phase 2?", "Yes. Ceevora supports ZATCA e-invoicing, including Phase 2. Contact us with your number of branches and tills, and we will tell you how long your setup would take.")],
+   src=("Source: ZATCA, twenty-fifth wave announcement", "https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx")),
+  "ar": dict(nav="الموجة 25 للفوترة", title="الموجة 25 للفوترة الإلكترونية: المهلة 1 فبراير 2027 | سيڤورا",
+   desc="تشمل الموجة 25 من الفوترة الإلكترونية المنشآت التي تجاوزت إيراداتها الخاضعة للضريبة 187,500 ريال في 2022 إلى 2025. الربط قبل 1 فبراير 2027. قائمة عملية للمحلات.",
+   h1="الموجة 25: ما المطلوب من المحلات الصغيرة قبل 1 فبراير 2027",
+   lead="تشمل الموجة الخامسة والعشرون المنشآت التي تجاوزت إيراداتها الخاضعة لضريبة القيمة المضافة 187,500 ريال في 2022 أو 2023 أو 2024 أو 2025. وعليها ربط نظام الفوترة بمنصة فاتورة في موعد أقصاه 1 فبراير 2027. ويشمل ذلك كثيرًا من المقاهي والمخابز والمطاعم والمحلات الصغيرة. هذه معلومات عامة وليست استشارة ضريبية.",
+   points=[("1. راجع إيراداتك", "راجع إيراداتك الخاضعة للضريبة في 2022 و2023 و2024 و2025. إذا تجاوزت 187,500 ريال فتأكد من الهيئة أو محاسبك هل تشملك هذه الموجة."),
+           ("2. ابحث عن إشعار الهيئة", "تُشعر الهيئة المنشآت المشمولة في كل موجة. تأكد من تحديث البريد الإلكتروني ورقم الجوال في حسابك لدى الهيئة."),
+           ("3. اسأل مزوّد الكاشير سؤالًا واحدًا", "هل يدعم هذا النظام الربط في المرحلة الثانية اليوم لمنشأتي؟ اطلب الإجابة كتابيًا. فالإيصال الذي يحمل رمز QR يخص المرحلة الأولى ولا يكفي."),
+           ("4. احصر أجهزتك", "اكتب كل فرع وكل جهاز يصدر الفواتير، فقد يحتاج كل منها إلى الربط."),
+           ("5. جهّز الدخول إلى منصة فاتورة", "الشخص المخوّل في حساب فاتورة هو من ينشئ رمز التحقق المستخدم لربط النظام."),
+           ("6. اختبر قبل الموعد", "اربط النظام ونفّذ عملية بيع وعملية استرجاع، وتأكد من قبول الهيئة لهما. واترك وقتًا لمعالجة أي مشكلة.")],
+   faq=[("من تشملهم الموجة 25؟", "المنشآت التي تجاوزت إيراداتها الخاضعة لضريبة القيمة المضافة 187,500 ريال في 2022 أو 2023 أو 2024 أو 2025، وفق إعلان الهيئة في 24 يوليو 2026."),
+        ("ما الموعد النهائي للموجة 25؟", "1 فبراير 2027."),
+        ("هل يكفي رمز QR على الإيصال؟", "لا. رمز QR من متطلبات المرحلة الأولى. أما المرحلة الثانية فتعني ربط نظامك بمنصة فاتورة."),
+        ("هل يدعم سيڤورا المرحلة الثانية؟", "نعم. يدعم سيڤورا الفوترة الإلكترونية للهيئة بما فيها المرحلة الثانية. أرسل لنا عدد فروعك وأجهزتك لنخبرك بالمدة التي يحتاجها إعدادك.")],
+   src=("المصدر: إعلان هيئة الزكاة والضريبة والجمارك عن الموجة الخامسة والعشرين", "https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx"))}),
  ("zatca", "zatca-e-invoicing", "jv_details", "guide", {
   "en": dict(nav="ZATCA e-invoicing guide", title="ZATCA E-Invoicing (Fatoora) Guide for Saudi Shops | Ceevora POS",
    desc="A plain guide to ZATCA e-invoicing in Saudi Arabia: Phase 1 generation, Phase 2 integration waves, what changes at the till and what to ask your POS provider.",
@@ -318,16 +390,16 @@ PAGES = [
 ]
 
 # guide pages that are marked up as articles, with the date their facts were last checked
-MODIFIED = {k: "2027-01-01" for k in ("kitchen", "accounting", "about")}  # last real content change, for the sitemap
-ARTICLE = {"zatca": "2027-01-01", "choose": "2026-12-27"}
+MODIFIED = {k: "2027-01-01" for k in ("erp", "kitchen", "accounting", "about")}  # last real content change, for the sitemap
+ARTICLE = {"wave25": "2027-01-01", "zatca": "2027-01-01", "choose": "2026-12-27"}
 
 UI = {
  "en": dict(sol="Solutions", home="Home", demo="Book a demo", other="العربية", flag="sa", olang="ar", types="Who it's for", features="Features", guides="Guides",
             what="What you get", check="What to check", cta_t="See it on your kind of shop", cta_b="Tell us how many shops and registers you run. We will walk through a sale, shift close, stock transfer and daily journal voucher.",
-            faq="Common questions", more="More from Ceevora POS", tag="Point of sale and store operations for Saudi Arabia", rights="All rights reserved.", contact="Contact", shot="Ceevora POS screen", tour="Watch the tour"),
+            faq="Common questions", more="More from Ceevora POS", tag="POS and ERP for Saudi Arabia", rights="All rights reserved.", contact="Contact", shot="Ceevora POS screen", tour="Watch the tour"),
  "ar": dict(sol="الحلول", home="الرئيسية", demo="احجز عرضًا", other="English", flag="ca", olang="en", types="لمن هذا النظام", features="المزايا", guides="أدلة",
             what="ما الذي تحصل عليه", check="ما الذي تتحقق منه", cta_t="شاهده على نوع متجرك", cta_b="أخبرنا بعدد الفروع والأجهزة لديك، وسنعرض لك عملية بيع وإغلاق وردية وتحويل مخزون وقيدًا يوميًا.",
-            faq="أسئلة شائعة", more="المزيد من سيڤورا POS", tag="نقاط البيع وعمليات المتاجر في السعودية", rights="جميع الحقوق محفوظة.", contact="تواصل معنا", shot="شاشة من سيڤورا POS", tour="شاهد الجولة"),
+            faq="أسئلة شائعة", more="المزيد من سيڤورا POS", tag="نقاط البيع ونظام ERP في السعودية", rights="جميع الحقوق محفوظة.", contact="تواصل معنا", shot="شاشة من سيڤورا POS", tour="شاهد الجولة"),
 }
 
 
@@ -402,6 +474,7 @@ def page(lang, key, slug, k, T):
     og = f"{SITE}assets/og-{lang}.jpg?v=3"
     pts = "".join(f'<article class="mod"><h3>{E(h)}</h3><p>{E(p)}</p></article>' for h, p in P["points"])
     faq = "".join(f"<details><summary>{E(q)}</summary><p>{E(a)}</p></details>" for q, a in P["faq"])
+    src = f'<p class="intro" style="margin-top:28px"><a href="{P["src"][1]}" rel="noopener">{E(P["src"][0])}</a></p>' if "src" in P else ""
     return f"""<!doctype html>
 <html lang="{lang}" dir="{"rtl" if lang == "ar" else "ltr"}">
 <head>
@@ -452,7 +525,7 @@ def page(lang, key, slug, k, T):
   </div>
   <div class="wrap"><figure class="hero-shot lg lg-pane">{shot(lang, k, R, U["shot"] + ": " + P["nav"])}</figure></div>
 </section>
-<section class="sec light"><div class="wrap"><h2>{U["check" if key == "choose" else "what"]}</h2><div class="grid">{pts}</div></div></section>
+<section class="sec light"><div class="wrap"><h2>{U["check" if key in ("choose", "wave25") else "what"]}</h2><div class="grid">{pts}</div>{src}</div></section>
 <section class="sec" id="faq"><div class="wrap"><h2>{U["faq"]}</h2>{faq}</div></section>
 <section class="sec dark"><div class="blobs" aria-hidden="true"><i></i></div><div class="wrap"><h2>{U["cta_t"]}</h2><p class="intro">{U["cta_b"]}</p><div class="ctas"><a class="btn btn-solid" href="{home}#contact">{U["demo"]}</a></div></div></section>
 <section class="sec"><div class="wrap"><h2>{U["more"]}</h2><div class="lp-links">{links(lang, R, slug)}</div></div></section>
@@ -462,7 +535,7 @@ def page(lang, key, slug, k, T):
     <div><img class="logo-l" src="{R}assets/logo.svg" alt="Ceevora" width="120" height="28" loading="lazy"><img class="logo-d" src="{R}assets/logo-dark.svg" alt="" width="120" height="28" loading="lazy"><p>{U["tag"]}</p></div>
     <div><h3>{U["contact"]}</h3><a href="{home}#contact">{U["demo"]}</a><a href="mailto:info@ceevora.com">info@ceevora.com</a></div>
   </div>
-  <p class="wrap copy"><span class="rights"><bdi>© 2026 Ceevora POS.</bdi> {U["rights"]}</span></p>
+  <p class="wrap copy"><span class="rights"><bdi>© 2027 Ceevora.</bdi> {U["rights"]}</span></p>
 </footer>
 </body>
 </html>
