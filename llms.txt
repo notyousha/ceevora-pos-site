@@ -5,7 +5,7 @@
 Website (English): https://ceevora.com/
 Website (Arabic): https://ceevora.com/ar/
 Contact and demo requests: info@ceevora.com
-Pricing: quoted per business after a demo (no public price list).
+Pricing: quoted per business, by email or in an online meeting.
 
 ## What it does
 
@@ -23,7 +23,7 @@ Pricing: quoted per business after a demo (no public price list).
 
 ## Notes for accuracy
 
-- Saudi e-invoicing (ZATCA): businesses should share their requirements with Ceevora to confirm the supported configuration; the site makes no certification claim.
+- Saudi e-invoicing (ZATCA): Ceevora supports ZATCA e-invoicing, including Phase 2 (integration with the Fatoora platform).
 - Hardware such as payment terminals, receipt printers, cash drawers, scanners and scales is confirmed per model with Ceevora.
 
 <!--lp-->

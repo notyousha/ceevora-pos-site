@@ -238,11 +238,11 @@ PAGES = [
            ("Languages", "The whole system works in Arabic, right to left, and in English."),
            ("Devices", "Windows and Android POS devices. Printers, drawers, scanners, scales and payment terminals are confirmed model by model."),
            ("What needs the internet", "Supported counter sales work offline and sync later. Online refunds, reports and provider integrations need a connection."),
-           ("Price", "Ceevora quotes each business after a demo, based on its shops, tills and modules.")],
+           ("Price", "Each business gets its own quote, by email or in an online meeting, based on its shops, tills and modules.")],
    faq=[("Is Ceevora available in Arabic?", "Yes. Ceevora POS works in Arabic, right to left, and in English."),
         ("Which businesses is Ceevora for?", "Cafés, bakeries, donut shops, restaurants and specialty retail shops in Saudi Arabia and the Middle East, from one shop to several branches."),
-        ("How much does Ceevora POS cost?", "There is no public price list. Ceevora gives a quote after a demo, based on your shops, tills and modules."),
-        ("Does Ceevora support ZATCA e-invoicing?", "Share your ZATCA requirements with Ceevora, and the team will confirm the supported configuration and onboarding scope for your business."),
+        ("How much does Ceevora POS cost?", "The price depends on your shops, tills and modules. Ceevora gives you a quote by email or in an online meeting."),
+        ("Does Ceevora support ZATCA e-invoicing?", "Yes. Ceevora supports ZATCA e-invoicing, including Phase 2 (integration with the Fatoora platform)."),
         ("How do I contact Ceevora?", "Email info@ceevora.com or book a demo on ceevora.com.")]),
   "ar": dict(nav="عن سيڤورا", title="ما هو سيڤورا POS؟ المزايا والأجهزة والحدود",
    desc="سيڤورا POS نظام كاشير سحابي وإدارة خلفية للمقاهي والمخابز والمطاعم والمحلات في السعودية، بالعربية والإنجليزية، ويعمل على أجهزة ويندوز وأندرويد.",
@@ -253,11 +253,11 @@ PAGES = [
            ("اللغات", "يعمل النظام كاملًا بالعربية من اليمين إلى اليسار وبالإنجليزية."),
            ("الأجهزة", "أجهزة نقاط بيع ويندوز وأندرويد. ويُؤكَّد توافق الطابعات والأدراج والماسحات والموازين وأجهزة الدفع حسب الطراز."),
            ("ما يحتاج إلى الإنترنت", "تعمل مبيعات الكاونتر المدعومة دون اتصال وتُزامَن لاحقًا. ويحتاج الاسترجاع عبر الإنترنت والتقارير وتكاملات المزوّدين إلى اتصال."),
-           ("السعر", "يقدّم سيڤورا عرض سعر لكل منشأة بعد العرض التجريبي حسب الفروع والأجهزة والوحدات.")],
+           ("السعر", "تحصل كل منشأة على عرض سعر خاص بالبريد الإلكتروني أو في اجتماع عبر الإنترنت، حسب الفروع والأجهزة والوحدات.")],
    faq=[("هل يدعم سيڤورا اللغة العربية؟", "نعم. يعمل سيڤورا POS بالعربية من اليمين إلى اليسار وبالإنجليزية."),
         ("لأي الأعمال صُمم سيڤورا؟", "للمقاهي والمخابز ومحلات الدونات والمطاعم والمتاجر المتخصصة في السعودية والشرق الأوسط، من فرع واحد إلى عدة فروع."),
-        ("كم سعر سيڤورا POS؟", "لا توجد قائمة أسعار منشورة. يقدّم سيڤورا عرض سعر بعد العرض التجريبي حسب الفروع والأجهزة والوحدات."),
-        ("هل يدعم سيڤورا الفوترة الإلكترونية للهيئة؟", "شاركنا متطلباتك الخاصة بهيئة الزكاة والضريبة والجمارك، وسيؤكد الفريق الإعداد المدعوم ونطاق التهيئة لمنشأتك."),
+        ("كم سعر سيڤورا POS؟", "يعتمد السعر على عدد الفروع والأجهزة والوحدات. يقدّم سيڤورا عرض سعر بالبريد الإلكتروني أو في اجتماع عبر الإنترنت."),
+        ("هل يدعم سيڤورا الفوترة الإلكترونية للهيئة؟", "نعم. يدعم سيڤورا الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك، بما فيها المرحلة الثانية (الربط مع منصة فاتورة)."),
         ("كيف أتواصل مع سيڤورا؟", "راسل info@ceevora.com أو احجز عرضًا من موقع ceevora.com.")])}),
  ("zatca", "zatca-e-invoicing", "jv_details", "guide", {
   "en": dict(nav="ZATCA e-invoicing guide", title="ZATCA E-Invoicing (Fatoora) Guide for Saudi Shops | Ceevora POS",
@@ -268,7 +268,7 @@ PAGES = [
            ("Phase 2: Integration (from 1 January 2023, in waves)", "The invoicing solution connects to ZATCA's Fatoora platform. ZATCA brings businesses in by waves based on revenue and notifies each one ahead of its date. Standard (business-to-business) invoices are cleared by ZATCA before they are shared; simplified invoices are reported shortly after the sale."),
            ("What changes at the till", "Every receipt must come from the compliant system, with the right VAT and QR code. Paper workarounds during an outage need a plan, so ask how offline sales are handled."),
            ("What to ask your POS provider", "Which phase and wave the provider supports for your business, how onboarding with ZATCA works, how offline sales are reported later, and how VAT reports reconcile to your accounts."),
-           ("Where Ceevora fits", "Ceevora sales reports include VAT, and receipts trace back to daily journal vouchers. Share your ZATCA requirements with us and we will confirm the supported configuration and onboarding scope for your business.")],
+           ("Where Ceevora fits", "Ceevora supports ZATCA e-invoicing, including Phase 2 (integration with the Fatoora platform). Sales reports include VAT, and receipts trace back to daily journal vouchers. Tell us your wave date and we will plan the setup with you.")],
    faq=[("Who has to follow ZATCA e-invoicing?", "VAT-registered persons in Saudi Arabia. Check zatca.gov.sa for the rules and exemptions that apply to you."),
         ("How do I know when Phase 2 applies to my business?", "ZATCA notifies businesses in advance of their integration wave. Check zatca.gov.sa and your ZATCA account for your date.")]),
   "ar": dict(nav="دليل الفوترة الإلكترونية (فاتورة)", title="دليل الفوترة الإلكترونية من الزكاة والضريبة (فاتورة) | سيڤورا POS",
@@ -279,7 +279,7 @@ PAGES = [
            ("المرحلة الثانية: الربط والتكامل (من 1 يناير 2023 على موجات)", "يرتبط حل الفوترة بمنصة فاتورة التابعة للهيئة. وتُدخل الهيئة المنشآت على موجات بحسب الإيرادات، وتُبلغ كل منشأة قبل موعدها. وتُعتمد الفواتير الضريبية القياسية (بين المنشآت) من الهيئة قبل مشاركتها، بينما يُبلَّغ عن الفواتير المبسطة بعد البيع بوقت قصير."),
            ("ما يتغير عند الكاشير", "يجب أن يصدر كل إيصال من النظام المتوافق بضريبة صحيحة ورمز QR. وتحتاج الحلول الورقية وقت الانقطاع إلى خطة، فاسأل كيف تُعالج المبيعات دون اتصال."),
            ("ما تسأل عنه مزوّد نقاط البيع", "أي مرحلة وموجة يدعمها المزوّد لمنشأتك، وكيف يتم التسجيل مع الهيئة، وكيف يُبلَّغ عن المبيعات دون اتصال لاحقًا، وكيف تتطابق تقارير الضريبة مع حساباتك."),
-           ("أين يأتي دور سيڤورا", "تتضمن تقارير مبيعات سيڤورا ضريبة القيمة المضافة، وتصل الإيصالات إلى القيود اليومية. شاركنا متطلباتك للفوترة الإلكترونية وسنؤكد الإعداد المدعوم ونطاق التسجيل لمنشأتك.")],
+           ("أين يأتي دور سيڤورا", "يدعم سيڤورا الفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك، بما فيها المرحلة الثانية (الربط مع منصة فاتورة). تتضمن تقارير المبيعات ضريبة القيمة المضافة، وتصل الإيصالات إلى القيود اليومية. أخبرنا بموعد موجتك لنخطط الإعداد معك.")],
    faq=[("من يجب عليه الالتزام بالفوترة الإلكترونية؟", "المسجلون في ضريبة القيمة المضافة في السعودية. راجع zatca.gov.sa للقواعد والاستثناءات التي تنطبق عليك."),
         ("كيف أعرف متى تنطبق المرحلة الثانية على منشأتي؟", "تُبلغ الهيئة المنشآت مسبقًا بموجة الربط الخاصة بها. راجع zatca.gov.sa وحسابك لدى الهيئة لمعرفة موعدك.")])}),
  ("choose", "how-to-choose-a-pos", "terminal", "guide", {
@@ -319,7 +319,7 @@ PAGES = [
 
 # guide pages that are marked up as articles, with the date their facts were last checked
 MODIFIED = {k: "2027-01-01" for k in ("kitchen", "accounting", "about")}  # last real content change, for the sitemap
-ARTICLE = {"zatca": "2026-12-04", "choose": "2026-12-27"}
+ARTICLE = {"zatca": "2027-01-01", "choose": "2026-12-27"}
 
 UI = {
  "en": dict(sol="Solutions", home="Home", demo="Book a demo", other="العربية", flag="sa", olang="ar", types="Who it's for", features="Features", guides="Guides",

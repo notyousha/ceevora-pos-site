@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://ceevora.com/</loc><lastmod>2026-11-28</lastmod>
+  <url><loc>https://ceevora.com/</loc><lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ceevora.com/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://ceevora.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ceevora.com/"/>
@@ -12,7 +12,7 @@
     <image:image><image:loc>https://ceevora.com/assets/cevora-transaction_history.webp</image:loc></image:image>
     <image:image><image:loc>https://ceevora.com/assets/video/ceevora-en-poster.jpg</image:loc></image:image>
   </url>
-  <url><loc>https://ceevora.com/ar/</loc><lastmod>2026-11-28</lastmod>
+  <url><loc>https://ceevora.com/ar/</loc><lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://ceevora.com/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://ceevora.com/ar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ceevora.com/"/>
@@ -47,8 +47,8 @@
   <url><loc>https://ceevora.com/ar/pos-accounting/</loc><lastmod>2027-01-01</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://ceevora.com/pos-accounting/"/><xhtml:link rel="alternate" hreflang="ar" href="https://ceevora.com/ar/pos-accounting/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://ceevora.com/pos-accounting/"/></url>
   <url><loc>https://ceevora.com/about/</loc><lastmod>2027-01-01</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://ceevora.com/about/"/><xhtml:link rel="alternate" hreflang="ar" href="https://ceevora.com/ar/about/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://ceevora.com/about/"/></url>
   <url><loc>https://ceevora.com/ar/about/</loc><lastmod>2027-01-01</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://ceevora.com/about/"/><xhtml:link rel="alternate" hreflang="ar" href="https://ceevora.com/ar/about/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://ceevora.com/about/"/></url>
-  <url><loc>https://ceevora.com/zatca-e-invoicing/</loc><lastmod>2026-12-04</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://ceevora.com/zatca-e-invoicing/"/><xhtml:link rel="alternate" hreflang="ar" href="https://ceevora.com/ar/zatca-e-invoicing/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://ceevora.com/zatca-e-invoicing/"/></url>
-  <url><loc>https://ceevora.com/ar/zatca-e-invoicing/</loc><lastmod>2026-12-04</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://ceevora.com/zatca-e-invoicing/"/><xhtml:link rel="alternate" hreflang="ar" href="https://ceevora.com/ar/zatca-e-invoicing/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://ceevora.com/zatca-e-invoicing/"/></url>
+  <url><loc>https://ceevora.com/zatca-e-invoicing/</loc><lastmod>2027-01-01</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://ceevora.com/zatca-e-invoicing/"/><xhtml:link rel="alternate" hreflang="ar" href="https://ceevora.com/ar/zatca-e-invoicing/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://ceevora.com/zatca-e-invoicing/"/></url>
+  <url><loc>https://ceevora.com/ar/zatca-e-invoicing/</loc><lastmod>2027-01-01</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://ceevora.com/zatca-e-invoicing/"/><xhtml:link rel="alternate" hreflang="ar" href="https://ceevora.com/ar/zatca-e-invoicing/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://ceevora.com/zatca-e-invoicing/"/></url>
   <url><loc>https://ceevora.com/how-to-choose-a-pos/</loc><lastmod>2026-12-27</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://ceevora.com/how-to-choose-a-pos/"/><xhtml:link rel="alternate" hreflang="ar" href="https://ceevora.com/ar/how-to-choose-a-pos/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://ceevora.com/how-to-choose-a-pos/"/></url>
   <url><loc>https://ceevora.com/ar/how-to-choose-a-pos/</loc><lastmod>2026-12-27</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://ceevora.com/how-to-choose-a-pos/"/><xhtml:link rel="alternate" hreflang="ar" href="https://ceevora.com/ar/how-to-choose-a-pos/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://ceevora.com/how-to-choose-a-pos/"/></url>
 <!--/lp--></urlset>
