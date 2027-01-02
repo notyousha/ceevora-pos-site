@@ -1,6 +1,6 @@
 # Ceevora (POS and ERP)
 
-> Ceevora (Arabic: سيڤورا) is a cloud point of sale and ERP system for cafés, bakeries and donut shops, restaurants and specialty retail in Saudi Arabia and the Middle East. The POS runs on Windows and Android devices. The ERP can be bought with the POS or on its own. Both work in Arabic (right to left) and English.
+> Ceevora (Arabic: سيڤورا) is a cloud point of sale and ERP system for cafés, bakeries and donut shops, restaurants and specialty retail in Saudi Arabia, Canada and the Middle East. The POS runs on Windows and Android devices. The ERP can be bought with the POS or on its own. Both work in Arabic (right to left) and English.
 
 Website (English): https://ceevora.com/
 Website (Arabic): https://ceevora.com/ar/
@@ -25,6 +25,7 @@ Pricing: quoted per business, by email or in an online meeting.
 ## Notes for accuracy
 
 - Saudi e-invoicing (ZATCA): Ceevora supports ZATCA e-invoicing, including Phase 2 (integration with the Fatoora platform).
+- Canada: sales tax setup and payment terminals are confirmed per business before purchase. Ask before using it in a Quebec restaurant or bar.
 - Hardware such as payment terminals, receipt printers, cash drawers, scanners and scales is confirmed per model with Ceevora.
 
 <!--lp-->
@@ -45,6 +46,8 @@ Pricing: quoted per business, by email or in an online meeting.
 - ZATCA Wave 25: https://ceevora.com/zatca-wave-25/ (Arabic: https://ceevora.com/ar/zatca-wave-25/)
 - ZATCA e-invoicing guide: https://ceevora.com/zatca-e-invoicing/ (Arabic: https://ceevora.com/ar/zatca-e-invoicing/)
 - How to choose a POS: https://ceevora.com/how-to-choose-a-pos/ (Arabic: https://ceevora.com/ar/how-to-choose-a-pos/)
+- Saudi Arabia: https://ceevora.com/saudi-arabia/ (Arabic: https://ceevora.com/ar/saudi-arabia/)
+- Canada: https://ceevora.com/canada/ (Arabic: https://ceevora.com/ar/canada/)
 <!--/lp-->## Media
 
 - Product tour video (English, 88 s): https://youtu.be/eZoAXbNy2o8
